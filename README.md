@@ -105,9 +105,12 @@ excitation parameters for single-cable vibratory harvesting of Camellia oleifera
 
 | 字段 | 内容 |
 |---|---|
-| `X.Data` / `Y.Data` | 绘图用 5 s 曲线：时间 (s) / 拉力 (N)，由 PCHIP 在传感器更新点上插值并截去负值 |
-| `BeforePchip.X` / `.Y` | 未处理的 30 s 原始记录：时间 (s) / 拉力 (kgf) |
-| `Description` | `FigureNumber`、`Panel`、`ClampingPosition`、`FrequencyHz`、`BiasMultiplier`、`Interpolation`、`KgfToN = 9.80665` |
+| `X.Data` / `Y.Data` | 图 20–22 的 0–5 s 绘图数据，时间 (s) / 拉力 (N)。直接使用这两个字段复现主图曲线。 |
+| `BeforePchip.X.Data` / `BeforePchip.Y.Data` | 经处理的传感器读数更新点，时间 (s) / 拉力 (kgf)。此字段未插值，负值已置零。 |
+| `Description` | `FigureNumber`、`Panel`、`ClampingPosition`、`FrequencyHz`、`BiasMultiplier`、`KgfToN = 9.80665` |
+| `Inset` | 图 20(c) 和图 20(e) 的放大窗时间 (s) / 拉力 (N)。 |
+
+论文主曲线在传感器读数更新点之间采用 PCHIP 插值，随后将负值置零。对发布版 `BeforePchip` 再次插值时，部分近零区段会与主图曲线不同。
 
 ### 1.9 三档预紧偏置下的加速度（图 24 的输入）
 
@@ -192,5 +195,4 @@ bianshi
 ## 6. 许可 / License
 
 代码与数据采用 MIT 许可，见 `LICENSE`。
-
 
