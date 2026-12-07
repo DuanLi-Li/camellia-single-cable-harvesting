@@ -48,6 +48,8 @@ excitation parameters for single-cable vibratory harvesting of Camellia oleifera
 
 > 注：近根部 10 Hz 的逆推记录已于 2026-11-28 复测更新（`逆推数据/sdd_d10hz0.1892a1b.mat`），其余 5 条未变。
 
+> 这 6 个文件另在 `加速度_1.0Tr/` 下集中存放了一份副本，方便直接按“1.0 倍额定力矩偏置”查找；两处内容完全相同。
+
 ### 1.4 田间原位试验（4.5 节 / 表 5 / 图 21、图 22）
 
 | 文件 | 说明 |
@@ -111,6 +113,8 @@ excitation parameters for single-cable vibratory harvesting of Camellia oleifera
 
 `加速度_三档偏置/` 为与 §1.8 同一批 18 个工况的加速度记录（文件名去掉 `lali` 后缀）。
 每个文件两通道，**通道 1 为仿真、通道 2 为实测**，与 §1.2、§1.3 一致，可直接按基波幅值计算图 24 的相对误差。
+
+统一偏置 1.0 *T*<sub>r</sub> 的 6 个加速度文件见 §1.3；另在 `加速度_1.0Tr/` 提供集中副本（与 `逆推数据/` 同名同内容）。
 
 ### 1.10 树干夹持与枝干夹持的冠层加速度（图 18）
 
