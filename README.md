@@ -156,7 +156,7 @@ excitation parameters for single-cable vibratory harvesting of Camellia oleifera
 为复现论文采用的刚度值，先将峰值载荷对应的位移按毫米四舍五入至小数点后四位，得到 **9.1914 mm**，再换算为 0.0091914 m。由此得到
 
 $$
-K_{\mathrm r}=\frac{435.14\,\mathrm{N}}{0.0091914\,\mathrm{m}}\approx 47\,342.08\,\mathrm{N/m}.
+K_{\mathrm r}=\frac{435.14\thinspace\mathrm{N}}{0.0091914\thinspace\mathrm{m}}\approx 47342.08\thinspace\mathrm{N/m}.
 $$
 
 若直接使用原始位移 9.191437 mm 计算，结果为 47 341.89 N/m。两者相差约 0.19 N/m，差异来自计算前对位移的舍入。
