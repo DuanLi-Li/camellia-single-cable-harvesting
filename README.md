@@ -5,6 +5,22 @@
 Data and code supporting the paper *"Piecewise nonlinear dynamics and inverse design of
 excitation parameters for single-cable vibratory harvesting of Camellia oleifera."*
 
+## Supplementary Material 1 — Free decay at three clamping positions
+
+[九条自由衰减记录 / Records](附件1_九组自由衰减/) · [逐条频谱结果 / Results](附件1_九组自由衰减/spectral_results.csv) · [复算脚本 / MATLAB](verify_records.m)
+
+Three free decays were recorded at each of three positions on the same second-order branch of one tree. The file prefixes `d`, `z` and `g` identify positions, and the suffixes 1–3 identify repeats. Use each file once. The matching filenames in §1.11 refer to copies of the same records.
+
+The CSV lists the primary peak frequency (Hz) and the secondary-to-primary amplitude and energy ratios (%). Values were transcribed from the reference values in an earlier comparison of spectral methods. The script checks the nine time series and calculates the statistics from the archived estimates. The original peak-selection routine is unavailable here. These checks do not independently reproduce the peak estimates from the waveforms.
+
+| Quantity | Range across nine records |
+|---|---:|
+| Primary peak frequency | 7.79–9.38 Hz |
+| Amplitude ratio | 10.2–27.7 % |
+| Energy ratio | 1.05–7.65 % |
+
+Each record has equal weight. For the nine energy ratios in percent, the mean is $\bar e=\sum_{i=1}^{9}e_i/9$ (3.75 %). The sample standard deviation is $s=\sqrt{\sum_{i=1}^{9}(e_i-\bar e)^2/8}$ (2.51 percentage points). Use the energy column directly to avoid further rounding of the displayed amplitude ratios.
+
 ## 1. 目录说明 / Contents
 
 图表号对应当前论文。未注明“论文”的 § 编号指本页小节。主分支包含 105 个 MAT 文件（含重复存放的记录）、柔索静态拉伸记录和参数辨识脚本。三段补充视频见 [v1.2.1 发布页](https://github.com/DuanLi-Li/camellia-single-cable-harvesting/releases/tag/v1.2.1)。该版本不含后续加入的柔索静态拉伸记录（§1.13）及近根部 10 Hz 的六次复测（§1.3）。复现当前表 4 和图 22、23 时请使用 `main` 分支。
@@ -99,6 +115,10 @@ excitation parameters for single-cable vibratory harvesting of Camellia oleifera
 
 `拉力试验_三档偏置/` 包含 18 条拉力记录，文件名以 `lali.mat` 结尾。各图左列为 10 Hz，右列为 13 Hz。各行子图 (a, b)、(c, d)、(e, f) 的 $T_{\mathrm b}/T_{\mathrm{crit}}$ 依次为 1.0、1.5、2.0。
 
+[逐图数据索引 / Tension and acceleration index](tension_index.csv) 按当前图号和子图字母列出夹持位置、频率、偏置倍数、两个文件路径及拉力采样点数。配对依据为工况，不假定两路记录的时间戳同步。
+
+**时间范围 / Time window.** Minimum tensions are calculated from the pre-interpolation readings in kgf multiplied by 9.80665 N/kgf. The first 5 s correspond to Figs. 19–21. For Fig. 21(c) (near free end, 10 Hz, 1.5 times the critical bias), the minimum was 0.02203 N over 0–5 s and 0 N over the full record (about 30 s). The observation of positive minima in all six conditions at this bias applies to the plotted interval. The script reports both intervals.
+
 下表按这三档的顺序列出文件名中的额定转矩归一化偏置 $T_{\mathrm b}/T_{\mathrm r}$。
 
 | 夹持位置 | 当前图号 | 10 Hz | 13 Hz |
@@ -162,6 +182,14 @@ $$
 若直接使用原始位移 9.191437 mm 计算，结果为 47 341.89 N/m。两者相差约 0.19 N/m，差异来自计算前对位移的舍入。
 
 ## 2. 运行 / How to run
+
+在仓库根目录运行 [verify_records.m](verify_records.m)，可检查补充材料 1 的逐条结果汇总、图 19～21 插值前的最小拉力、图 22 和表 4 的基波幅值，以及图 23 额定偏置组的平均误差。该脚本只读取文件，已在 MATLAB R2024b 中测试。
+
+```matlab
+verify_records
+```
+
+**辨识脚本**
 
 1. 把整个仓库下载到本地（Code → Download ZIP）；
 2. 打开 MATLAB（R2020b 或更高，需要 Signal Processing Toolbox 的 `findpeaks`）；

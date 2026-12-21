@@ -1,0 +1,19 @@
+figure,panel,position,frequency_Hz,bias_multiple,tension_file,acceleration_file,pre_pchip_count,plot_count
+19,a,Near root,10,1.0,拉力试验_三档偏置/近根部/sdd_d10hz0.1892a0.2531blali.mat,加速度_三档偏置/sdd_d10h0.1892a0.2531b.mat,2343,15390
+19,b,Near root,13,1.0,拉力试验_三档偏置/近根部/sdd_d13hz0.3785a0.0432blali.mat,加速度_三档偏置/sdd_d13h0.3785a0.0432b.mat,2314,15380
+19,c,Near root,10,1.5,拉力试验_三档偏置/近根部/sdd_d10hz0.1892a0.37965blali.mat,加速度_三档偏置/sdd_d10h0.1892a0.37965b.mat,2205,15357
+19,d,Near root,13,1.5,拉力试验_三档偏置/近根部/sdd_d13hz0.3785a0.0648blali.mat,加速度_三档偏置/sdd_d13h0.3785a0.0648b.mat,2323,15401
+19,e,Near root,10,2.0,拉力试验_三档偏置/近根部/sdd_d10hz0.1892a0.5062blali.mat,加速度_三档偏置/sdd_d10h0.1892a0.5062b.mat,2215,15387
+19,f,Near root,13,2.0,拉力试验_三档偏置/近根部/sdd_d13hz0.37850.0864blali.mat,加速度_三档偏置/sdd_d13h0.3785a0.0864b.mat,2298,15388
+20,a,Middle position,10,1.0,拉力试验_三档偏置/中间位置/sdd_z10hz0.3a0.0716blali.mat,加速度_三档偏置/sdd_z10h0.3a0.0716b.mat,2162,15356
+20,b,Middle position,13,1.0,拉力试验_三档偏置/中间位置/sdd_z13hz0.3936a0.0621blali.mat,加速度_三档偏置/sdd_z13h0.3936a0.0621b.mat,2296,15383
+20,c,Middle position,10,1.5,拉力试验_三档偏置/中间位置/sdd_z10hz0.3a0.1074blali.mat,加速度_三档偏置/sdd_z10hz0.3a0.1074b.mat,2244,15390
+20,d,Middle position,13,1.5,拉力试验_三档偏置/中间位置/sdd_z13hz0.3936a0.09315blali.mat,加速度_三档偏置/sdd_z13h0.3936a0.09315b.mat,2318,15377
+20,e,Middle position,10,2.0,拉力试验_三档偏置/中间位置/sdd_z10hz0.3a0.1432blali.mat,加速度_三档偏置/sdd_z10h0.3a0.1432b.mat,2204,15365
+20,f,Middle position,13,2.0,拉力试验_三档偏置/中间位置/sdd_z13hz0.3936a0.1242blali.mat,加速度_三档偏置/sdd_z13hz0.3936a0.1242b.mat,2330,15399
+21,a,Near free end,10,1.0,拉力试验_三档偏置/近自由端/sdd_g10hz0.3585a0.0081blali.mat,加速度_三档偏置/sdd_g10hz0.3585a0.0081b.mat,2285,15377
+21,b,Near free end,13,1.0,拉力试验_三档偏置/近自由端/sdd_g13hz0.409a0.0816blali.mat,加速度_三档偏置/sdd_g130.409a0.0816b.mat,2317,15378
+21,c,Near free end,10,1.5,拉力试验_三档偏置/近自由端/sdd_g10hz0.3585a0.01215blali.mat,加速度_三档偏置/sdd_g10h0.3585a0.01215b.mat,2330,15392
+21,d,Near free end,13,1.5,拉力试验_三档偏置/近自由端/sdd_g13hz0.409a0.1224blali.mat,加速度_三档偏置/sdd_g13h0.409a0.1224b.mat,2313,15377
+21,e,Near free end,10,2.0,拉力试验_三档偏置/近自由端/sdd_g10hz0.3585a0.0162blali.mat,加速度_三档偏置/sdd_g10h0.3585a0.0162b.mat,2129,15343
+21,f,Near free end,13,2.0,拉力试验_三档偏置/近自由端/sdd_g13hz0.409a0.1632blali.mat,加速度_三档偏置/sdd_g13h0.409a0.1632b.mat,2347,15409
