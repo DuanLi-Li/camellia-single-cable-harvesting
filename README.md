@@ -75,7 +75,7 @@ Each record has equal weight. For the nine energy ratios in percent, the mean is
 
 **近根部 10 Hz 复测。** 2026 年 12 月 18 日，交变转矩幅值比为 0.1892，静态偏置比为 **0.97**（2.3183 N·m）。原始文件名中的 `1b` 沿用旧标记，六次复测的实际偏置均为 0.97 倍额定转矩。预试验中通过 dSPACE 实时观察到较高预加载下的加速度响应有减弱趋势，据此选择该偏置。
 
-**Near-root tests at 10 Hz.** All six repeats used a static bias of 0.97 times the rated torque. The original `1b` filename label was retained. The other five conditions in Table 4 used the rated torque as the static bias.
+**Fig. 23, fourth group (0.97–1.00 times the rated torque).** All six near-root repeats at 10 Hz used a static bias of 0.97 times the rated torque. The original `1b` filename label was retained. The other five conditions in Table 4 used the rated torque as the static bias.
 
 文件 `sdd_d10hz0.1892a1b_1.mat` 至 `sdd_d10hz0.1892a1b_6.mat` 按序号对应的实测幅值为 36.33、39.32、39.38、39.73、39.51 和 39.84 m/s²。全部六次均纳入统计，均值为 39.02 m/s²，相对目标误差为 −2.5 %，样本标准差为 1.33 m/s²，变异系数为 3.41 %。图 22(a) 展示幅值最接近均值的第 2 次记录，表 4 使用六次均值。
 
@@ -142,7 +142,7 @@ Each record has equal weight. For the nine energy ratios in percent, the mean is
 
 ### 1.9 三档偏置下的加速度（论文 §4.5 / 图 23）
 
-`加速度_三档偏置/` 包含 18 条双通道记录。按位置、频率和偏置与 §1.8 匹配。部分文件名的频率写法不同，例如近自由端 13 Hz 首档为 `sdd_g130.409a0.0816b.mat`。图 23 的第四组使用 表 4 所列六个工况（§1.3，共 11 条记录）。
+`加速度_三档偏置/` 包含 18 条双通道记录。按位置、频率和偏置与 §1.8 匹配。部分文件名的频率写法不同，例如近自由端 13 Hz 首档为 `sdd_g130.409a0.0816b.mat`。图 23 第四组标为 **0.97–1.00 $T_{\mathrm r}$**（§1.3，共 11 条记录）。近根部 10 Hz 使用 0.97 倍额定转矩，其余五个工况使用 1.00 倍。
 
 每组均有六个工况。蓝色箱线图以模型预测基波幅值为参考，红色箱线图以 40 m/s² 为参考。绝对相对误差为实测值与参考值之差的绝对值除以参考值，以百分数表示。
 
