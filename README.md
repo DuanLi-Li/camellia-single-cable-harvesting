@@ -67,17 +67,17 @@ Each record has equal weight. For the nine energy ratios in percent, the mean is
 | 夹持位置 | 频率 (Hz) | 图 22 | 实测幅值 | 相对目标误差 | 数据来源 |
 |---|---:|:---:|---:|---:|---|
 | 近根部 | 13 | (b) | 45.92 | +14.8 % | [单次记录](逆推数据/sdd_d13hz0.3784a1b.mat) |
-| 近根部 | 10 | (a) | **39.02** | **−2.5 %** | [六次复测](逆推数据/近根部10Hz复测/)，波形取[第 2 次](逆推数据/近根部10Hz复测/sdd_d10hz0.1892a1b_2.mat) |
+| 近根部 | 10 | (a) | **39.02** | **−2.5 %** | [六次复测](逆推数据/近根部10Hz复测/)，波形取[第 2 次](逆推数据/近根部10Hz复测/sdd_d10hz0.1892a0.97b_2.mat) |
 | 中间位置 | 13 | (d) | 36.79 | −8.0 % | [单次记录](逆推数据/sdd_z13hz0.3936a1b.mat) |
 | 中间位置 | 10 | (c) | 33.24 | −16.9 % | [单次记录](逆推数据/sdd_z10hz0.3a1b.mat) |
 | 近自由端 | 13 | (f) | 33.34 | −16.7 % | [单次记录](逆推数据/sdd_g13hz0.4090a1b.mat) |
 | 近自由端 | 10 | (e) | 37.89 | −5.3 % | [单次记录](逆推数据/sdd_g10hz0.3584a1b.mat) |
 
-**近根部 10 Hz 复测。** 2026 年 12 月 18 日，交变转矩幅值比为 0.1892，静态偏置比为 **0.97**（2.3183 N·m）。原始文件名中的 `1b` 沿用旧标记，六次复测的实际偏置均为 0.97 倍额定转矩。预试验中通过 dSPACE 实时观察到较高预加载下的加速度响应有减弱趋势，据此选择该偏置。
+**近根部 10 Hz 复测。** 2026 年 12 月 18 日，交变转矩幅值比为 0.1892，静态偏置比为 **0.97**（2.3183 N·m）。六次复测的文件名已由 `1b` 更正为 `0.97b`，MAT 文件内容和内部变量名均未改变。预试验中通过 dSPACE 实时观察到较高预加载下的加速度响应有减弱趋势，据此选择该偏置。
 
-**Fig. 23, fourth group (0.97–1.00 times the rated torque).** All six near-root repeats at 10 Hz used a static bias of 0.97 times the rated torque. The original `1b` filename label was retained. The other five conditions in Table 4 used the rated torque as the static bias.
+**Fig. 23, fourth group (0.97–1.00 times the rated torque).** All six near-root repeats at 10 Hz used a static bias of 0.97 times the rated torque. The six filenames now use `0.97b` instead of `1b`. The MAT files and their internal variable names are unchanged. The other five conditions in Table 4 used the rated torque as the static bias.
 
-文件 `sdd_d10hz0.1892a1b_1.mat` 至 `sdd_d10hz0.1892a1b_6.mat` 按序号对应的实测幅值为 36.33、39.32、39.38、39.73、39.51 和 39.84 m/s²。全部六次均纳入统计，均值为 39.02 m/s²，相对目标误差为 −2.5 %，样本标准差为 1.33 m/s²，变异系数为 3.41 %。图 22(a) 展示幅值最接近均值的第 2 次记录，表 4 使用六次均值。
+文件 `sdd_d10hz0.1892a0.97b_1.mat` 至 `sdd_d10hz0.1892a0.97b_6.mat` 按序号对应的实测幅值为 36.33、39.32、39.38、39.73、39.51 和 39.84 m/s²。全部六次均纳入统计，均值为 39.02 m/s²，相对目标误差为 −2.5 %，样本标准差为 1.33 m/s²，变异系数为 3.41 %。图 22(a) 展示幅值最接近均值的第 2 次记录，表 4 使用六次均值。
 
 **复算方法。** 对每条记录的仿真和实测通道分别取末段约 70 %（MATLAB 索引 `round(0.30*N):N`，`N` 为采样点数）。各通道减去该段均值后，用常数项及激励频率的第 1～3 阶正、余弦项作最小二乘拟合。基频幅值为一阶正、余弦系数的平方和开方。先按工况分别求实测和仿真幅值的均值，再计算误差。所有统计使用未舍入值，表中数值仅作显示。
 
