@@ -34,7 +34,9 @@ for i=1:height(I)
     fprintf('%d(%s)   %12.5f             %12.5f\n',I.figure(i),I.panel(i),min(force(t>=0 & t<=5)),min(force))
 end
 
-% Table 4 and the rated-bias group in Fig. 23. One vote per condition.
+% The six near-root 10 Hz repeats used 0.97 Tr despite the original 1b label.
+% The other five settings used 1.00 Tr.
+% Table 4 and the fourth group in Fig. 23. One vote per condition.
 folder = fullfile(base,'逆推数据');
 files = {'sdd_d10hz0.1892a1b','sdd_d13hz0.3784a1b','sdd_z10hz0.3a1b',...
          'sdd_z13hz0.3936a1b','sdd_g10hz0.3584a1b','sdd_g13hz0.4090a1b'};
