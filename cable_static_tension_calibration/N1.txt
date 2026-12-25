@@ -1,6 +1,6 @@
 &_&_&	3
 SampleCode	N1
-SampleName	¿≠…Ï1
+SampleName	Tensile 1
 TestDate	2026/6/18 10:40:28
 Load	LoadY	Position	Displacement	Extension	Deformation	ExtensionX	ExtensionY	ExtensionZ	ExtensionA	StepIndex	Time	Speed	Gauge	Temperature
 -0.12	-0.12	921.8162	0	0	0	0	0	0	0	0	0.03410006	0	0	0
